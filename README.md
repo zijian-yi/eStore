@@ -168,9 +168,6 @@ annotated methods, the `compile-queries` profile generates a `Transformed<Name>T
 `estore/target/generated-test-sources/compiled-queries`, where those methods' Cypher queries are
 compiled to Java. The build fails if a query cannot be compiled.
 
-The codegen plugin depends on `estore`, so install both first, then build the `estore` POM
-directly:
-
 ```bash
 mvn -pl estore -am install -DskipTests && mvn -pl estore-maven-plugin install
 mvn -f estore -Pcompile-queries test
